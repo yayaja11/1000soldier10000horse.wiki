@@ -1,3 +1,4 @@
+{
 main 
 
 // Decompiled with JetBrains decompiler
@@ -156,7 +157,7 @@ namespace EncryptFixKey
 }
 
 
-
+}
 
 
 

@@ -1,13 +1,13 @@
 이 프로그램은 랜섬웨어를 분석하기 위한 환경을 구축한 프로그램으로 실행시 해당폴더의 xxx디렉토리의 내용이 모두 암호화 됩니다. 
-복호화 시 decrypt.c 파일 사용
+복호화 시 decrypt.c 파일을 사용하세요
 
-실행받기 위해 다운받아야 할 파일들 링크 - https://github.com/yayaja11/1000soldier10000horse
+실행하기 위해 다운받아야 할 파일들 링크 - https://github.com/yayaja11/1000soldier10000horse
 
 ***실행방법***
 
 0. compile 하기 전 미리 터미널에서 설치된 패키지들을 최신버전으로 업그레이드 시켜줍니다.
   sudo apt-get update        
-  openssh헤더파일의 오류를 잡기위해 아래 명령어를 칩니다.       
+  openssh헤더파일의 오류를 잡기위해 아래 명령어를 입력해줍시다.       
  sudo apt-get install libssl-dev
 
 1. 위 링크를 통해 fork 후 저장소를 clone한다. 
@@ -40,4 +40,9 @@ LINUX 실행 명령어
 유튜브 영상  https://www.youtube.com/watch?v=vU5FG_M30x8
 
 출처 https://github.com/alextspy/Ransomware
+
+
+
+
+
 

@@ -7,7 +7,7 @@
 
 0. compile 하기 전 미리 터미널에서 설치된 패키지들을 최신버전으로 업그레이드 시켜줍니다.
   sudo apt-get update        
-  openssh헤더파일의 오류를 잡기위해 아래 명령어를 칩니다.
+  openssh헤더파일의 오류를 잡기위해 아래 명령어를 칩니다.       
  sudo apt-get install libssl-dev
 
 1. 위 링크를 통해 fork 후 저장소를 clone한다. 

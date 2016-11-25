@@ -8,7 +8,8 @@
 1. 위 링크를 통해 fork 후 저장소를 clone한다. 
 
 2. 컴파일을 통하여 암호화 실행파일, 복호화 실행파일을 생성해 준다.         
-LINUX 실행 명령어-> gcc encrypt.c -lcrypto -o encrypt(생성시키고자 하는 암호화 실행파일의 이름)         
+LINUX 실행 명령어
+-> gcc encrypt.c -lcrypto -o encrypt(생성시키고자 하는 암호화 실행파일의 이름)         
                    gcc decrypt.c -lcrypto -o deceypt(생성시키고자 하는 복호화 실행파일의 이름)        
 3. 명령어 ./encrypt를 입력하여 암호화를 실행시킨 후 파일의 암호화를 확인한다. 
 

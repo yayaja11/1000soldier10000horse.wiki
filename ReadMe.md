@@ -5,6 +5,10 @@
 
 ***실행방법***
 
+0. compile 하기 전 미리 터미널에서 설치된 패키지들을 최신버전으로 업그레이드 시켜줍니다.
+sudo apt-get update
+ sudo apt-get install libssl-dev
+
 1. 위 링크를 통해 fork 후 저장소를 clone한다. 
 
 2. 컴파일을 통하여 암호화 실행파일, 복호화 실행파일을 생성해 준다.         

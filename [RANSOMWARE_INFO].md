@@ -1,6 +1,7 @@
 HELLO, (UID 명령어 처리).  
   
-/Home/(UID 명령어 처리)/Desktop/ransomeware 내의 모든 파일들이 암호화되었다.  
+지정된 경로 내의 모든 파일들이 암호화되었다.  
+(Default path: /Home/(UID 명령어 처리)/Desktop/ransomeware)  
 복호화를 원한다면 다음 순서를 진행하라.  
   
 Decrypt 방법: 컴파일 후 실행  

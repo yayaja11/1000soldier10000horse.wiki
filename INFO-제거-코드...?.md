@@ -1,6 +1,6 @@
 http://shaeod.tistory.com/320 참조 or  
   
--#include<stdio.h>  
+#include <stdio.h>  
   
 main()  
 {  

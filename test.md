@@ -1,0 +1,3 @@
+[[images/pototo.jpg]]
+
+test
